@@ -7,4 +7,8 @@ public class Produto {
     this.preco = preco;
 
 }
+  public void aplicarDesconto(double porcentagem){
+    this.preco -= this.preco * (porcentagem / 100);
+    System.out.println("Novo preço de desconto" + this.preco);
+  }
 }
